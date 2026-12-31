@@ -1,0 +1,73 @@
+/* Styles complémentaires pour les pages « Modèle de CV par métier » */
+.breadcrumb {
+  font-size: .82rem; color: var(--muted); margin: 22px 0 6px;
+}
+.breadcrumb a { color: var(--ink-soft); text-decoration: none; }
+.breadcrumb a:hover { color: var(--primary); text-decoration: underline; }
+.breadcrumb span { margin: 0 7px; }
+
+.modele-hero { padding: 10px 0 28px; max-width: 860px; }
+.modele-hero h1 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.16; letter-spacing: -.03em; margin: 8px 0 12px; }
+.modele-hero p { color: var(--ink-soft); font-size: 1.02rem; margin: 0 0 18px; }
+.meta-line { display: flex; flex-wrap: wrap; gap: 10px; font-size: .8rem; color: var(--muted); }
+
+.modele-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 26px; align-items: start; padding-bottom: 48px;
+}
+.modele-content { display: grid; gap: 18px; }
+.modele-block { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.modele-block h2 { margin: 0 0 12px; font-size: 1.2rem; letter-spacing: -.015em; }
+.modele-block h2 .num { color: var(--primary); margin-right: 8px; }
+.modele-block ul, .modele-block ol { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+.modele-block li { margin-bottom: 7px; }
+.modele-block strong { color: var(--ink); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 6px 12px; border-radius: 999px; background: var(--primary-light); color: var(--primary-dark); font-size: .84rem; font-weight: 650; }
+.quote {
+  margin: 0; padding: 14px 16px; border-left: 4px solid var(--wave);
+  background: #f0f9ff; border-radius: 0 9px 9px 0; color: #0c4a6e; font-size: .92rem;
+}
+
+/* Mini-apercu du CV */
+.mini-cv { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; box-shadow: var(--shadow); font-size: .85px; font-size: 12.5px; }
+.mini-cv h3 { margin: 0 0 2px; font-size: 19px; letter-spacing: -.02em; }
+.mini-cv .mini-title { color: var(--primary-dark); font-weight: 700; margin-bottom: 8px; }
+.mini-cv .mini-contact { font-size: 11px; color: var(--muted); border-bottom: 2px solid var(--primary); padding-bottom: 10px; margin-bottom: 12px; }
+.mini-cv h4 { margin: 12px 0 6px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--primary-dark); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.mini-cv .mini-entry { margin-bottom: 8px; }
+.mini-cv .mini-entry b { display: block; }
+.mini-cv .mini-entry span { color: var(--muted); font-size: 11px; }
+.mini-cv ul { margin: 4px 0 0; padding-left: 16px; color: var(--ink-soft); }
+.mini-cv li { margin-bottom: 3px; }
+
+/* Colonne latérale */
+.modele-side { position: sticky; top: 88px; display: grid; gap: 16px; }
+.side-cta { padding: 20px; border-radius: var(--radius); background: linear-gradient(135deg, #1e1b4b, #312e81); color: #fff; }
+.side-cta h2 { margin: 0 0 8px; font-size: 1.08rem; }
+.side-cta p { margin: 0 0 14px; font-size: .88rem; color: #c7d2fe; }
+.side-cta .btn { width: 100%; }
+.side-cta .hint { color: #c7d2fe; margin-top: 9px; display: block; text-align: center; }
+.side-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.side-box h3 { margin: 0 0 10px; font-size: .92rem; }
+.side-box ul { margin: 0; padding-left: 17px; font-size: .86rem; color: var(--ink-soft); }
+.side-box li { margin-bottom: 7px; }
+.side-box a { text-decoration: none; font-weight: 600; }
+.side-box a:hover { text-decoration: underline; }
+
+/* Grille du hub */
+.hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 48px; }
+.hub-card { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; transition: transform .12s ease, border-color .15s ease; }
+.hub-card:hover { transform: translateY(-2px); border-color: var(--primary); }
+.hub-card h2 { margin: 0 0 6px; font-size: 1.04rem; color: var(--ink); }
+.hub-card p { margin: 0; font-size: .88rem; color: var(--ink-soft); }
+.hub-card .tag { display: inline-block; margin-bottom: 10px; }
+
+@media (max-width: 980px) {
+  .modele-grid { grid-template-columns: 1fr; }
+  .modele-side { position: static; }
+  .hub-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .hub-grid { grid-template-columns: 1fr; }
+}

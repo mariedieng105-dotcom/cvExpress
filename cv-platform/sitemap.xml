@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://votre-domaine.fr/</loc>
+    <changefreq>weekly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/"/>
+  </url>
+
+  <!-- Hub modèles -->
+  <url>
+    <loc>https://votre-domaine.fr/modeles/cv/</loc>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/modeles/cv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/modeles/cv/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/modeles/cv/developpeur-web/</loc>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/modeles/cv/developpeur-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/modeles/cv/software-developer/"/>
+  </url>
+  <url><loc>https://votre-domaine.fr/modeles/cv/infirmier/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://votre-domaine.fr/modeles/cv/commercial/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://votre-domaine.fr/modeles/cv/comptable/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://votre-domaine.fr/modeles/cv/enseignant/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://votre-domaine.fr/modeles/cv/sans-experience/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Hub guides -->
+  <url>
+    <loc>https://votre-domaine.fr/guides/</loc>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/guides/comment-rediger-un-cv-ats/</loc>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/guides/comment-rediger-un-cv-ats/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/guides/ats-friendly-resume/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/guides/lettre-de-motivation/</loc>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/guides/lettre-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/guides/cover-letter/"/>
+  </url>
+  <url><loc>https://votre-domaine.fr/guides/erreurs-cv-a-eviter/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://votre-domaine.fr/guides/mots-cles-cv/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Version anglaise -->
+  <url>
+    <loc>https://votre-domaine.fr/en/</loc>
+    <changefreq>weekly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/en/modeles/cv/</loc>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/modeles/cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/modeles/cv/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/en/modeles/cv/software-developer/</loc>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/modeles/cv/software-developer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/modeles/cv/developpeur-web/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/en/guides/</loc>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/guides/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/en/guides/ats-friendly-resume/</loc>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/guides/ats-friendly-resume/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/guides/comment-rediger-un-cv-ats/"/>
+  </url>
+  <url>
+    <loc>https://votre-domaine.fr/en/guides/cover-letter/</loc>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/guides/cover-letter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/guides/lettre-de-motivation/"/>
+  </url>
+</urlset>

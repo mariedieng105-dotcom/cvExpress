@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paiement — Pack Complet | CVExpress</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body no-print>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">CV</span> CVExpress</a>
+      <nav class="nav">
+        <a href="index.html">← Retour à mon CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container checkout-main">
+    <div class="demo-banner no-print">
+      <strong>Prototype V1 — paiement manuel</strong>
+      Le lien Wave ci-dessous est bien le tien. La validation automatique (webhook) et le déverrouillage du PDF se feront en V2 avec Lemon Squeezy + Wave Business API. Pour tester le parcours complet, utilise le lien « Mode démo » en bas de page.
+    </div>
+
+    <div class="checkout-grid">
+      <!-- Récapitulatif -->
+      <aside class="panel summary-card">
+        <h2>Votre commande</h2>
+        <div class="summary-line"><span>Pack Complet — CVExpress</span><strong>5 €</strong></div>
+        <div class="summary-line"><span>Équivalent Afrique de l'Ouest</span><strong>3 000 FCFA</strong></div>
+        <div class="summary-line total"><span>Total à payer</span><span>5 € / 3 000 FCFA</span></div>
+        <ul class="summary-features">
+          <li>Export PDF sans filigrane</li>
+          <li>3 modèles professionnels + modèles premium</li>
+          <li>Score ATS et conseils personnalisés</li>
+          <li>Accès à vie, paiement unique</li>
+        </ul>
+        <p class="hint" style="margin-top:14px">Votre CV est conservé dans ce navigateur : il reste intact quand vous revenez après le paiement.</p>
+      </aside>
+
+      <!-- Moyens de paiement -->
+      <div>
+        <!-- WAVE -->
+        <section class="panel pay-method" aria-labelledby="wave-title">
+          <div class="pay-method-head">
+            <h2 id="wave-title"><span class="pay-dot wave">W</span> Payer avec Wave</h2>
+            <span class="tag wave">Sénégal &amp; Afrique de l'Ouest</span>
+          </div>
+          <p class="pay-desc">Payez depuis l'application Wave avec votre solde ou votre agent le plus proche, sans carte bancaire.</p>
+          <div class="amount-box">
+            <div><strong>Montant à saisir dans l'app Wave</strong><br><span>Le montant n'est pas pré-rempli dans la caisse Wave</span></div>
+            <span class="amount" id="wave-amount">3 000 FCFA</span>
+          </div>
+          <ol class="steps">
+            <li>Cliquez sur « Ouvrir Wave » pour afficher le QR code de paiement.</li>
+            <li>Scannez le QR code avec l'app Wave.</li>
+            <li>Saisissez exactement <strong>3 000 FCFA</strong> puis confirmez.</li>
+            <li>Revenez ici et cliquez sur « J'ai déjà payé » pour finaliser.</li>
+          </ol>
+          <div class="pay-actions">
+            <a class="btn btn-wave btn-lg" id="wave-pay-btn" href="https://pay.wave.com/m/M_sn_1fdc9XL-U9FT/c/sn/" target="_blank" rel="noopener noreferrer">Ouvrir Wave pour payer ↗</a>
+          </div>
+
+          <details class="manual-box">
+            <summary>J'ai déjà payé avec Wave</summary>
+            <form class="manual-form" id="wave-manual-form">
+              <div class="field"><label for="wf-email">Votre e-mail</label><input id="wf-email" type="email" required placeholder="vous@exemple.com"></div>
+              <div class="grid-2">
+                <div class="field"><label for="wf-phone">Numéro Wave utilisé</label><input id="wf-phone" required placeholder="+221 77 000 00 00"></div>
+                <div class="field"><label for="wf-ref">Référence de la transaction</label><input id="wf-ref" required placeholder="Ex. : WV-2026-..."></div>
+              </div>
+              <button type="button" id="wave-submit-btn" class="btn btn-primary">Envoyer ma preuve de paiement</button>
+              <div class="notice" id="wave-notice" role="status"></div>
+            </form>
+          </details>
+        </section>
+
+        <!-- CARTE / INTERNATIONAL -->
+        <section class="panel pay-method" aria-labelledby="card-title">
+          <div class="pay-method-head">
+            <h2 id="card-title"><span class="pay-dot card">€</span> Carte, Apple Pay &amp; PayPal</h2>
+            <span class="tag">International</span>
+          </div>
+          <p class="pay-desc">Pour les visiteurs hors Afrique de l'Ouest. Les données de carte ne transitent jamais par ce site : le paiement est hébergé par Lemon Squeezy (TVA et taxes internationales gérées automatiquement).</p>
+          <div class="pay-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="lemon-btn">Payer 5 € en toute sécurité</button>
+            <span class="hint">Stripe peut être branché à la place si tu préfères gérer la facturation toi-même.</span>
+          </div>
+          <div class="notice" id="lemon-notice" role="status"></div>
+        </section>
+
+        <div class="panel" style="padding:18px 22px">
+          <strong style="font-size:.92rem">Déjà payé ? Récupérer mon export</strong>
+          <p class="pay-desc" style="margin:6px 0 12px">Saisis l'identifiant de commande reçu dans ton e-mail de confirmation (ou ton identifiant Wave validé).</p>
+          <div class="pay-actions">
+            <input id="recover-id" type="text" placeholder="cvx_..." style="flex:1;min-width:180px;padding:10px 12px;border:1px solid var(--line);border-radius:8px">
+            <button type="button" id="recover-btn" class="btn btn-outline btn-sm">Déverrouiller mon PDF</button>
+          </div>
+        </div>
+
+        <div class="panel" style="padding:18px 22px">
+          <strong style="font-size:.92rem">Tester le téléchargement (mode démo)</strong>
+          <p class="pay-desc" style="margin:6px 0 12px">Simule la fin du parcours pour vérifier l'aperçu et l'export PDF de ton CV. À retirer une fois le paiement automatisé branché.</p>
+          <a class="btn btn-outline btn-sm" href="index.html?unlocked=demo">Revenir au CV et exporter en PDF (démo) →</a>
+        </div>
+
+        <div class="trust-strip">
+          <span>🔒 Paiement sécurisé</span>
+          <span>✓ Aucune donnée de carte stockée</span>
+          <span>↩ Remboursement sous 7 jours</span>
+          <span>✉ Support par e-mail</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 CVExpress — Prototype</span>
+      <span>Confidentialité · CGU · Mentions légales · Contact</span>
+    </div>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Générateur de CV ATS gratuit — Créez votre CV en 5 minutes | CVExpress</title>
+  <meta name="description" content="Créez un CV professionnel compatible ATS en 5 minutes, avec aperçu en direct et modèles par métier. Export PDF sans filigrane à partir de 5 € ou 3 000 FCFA (paiement Wave accepté).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://votre-domaine.fr/">
+  <link rel="alternate" hreflang="fr" href="https://votre-domaine.fr/">
+  <link rel="alternate" hreflang="en" href="https://votre-domaine.fr/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Générateur de CV ATS gratuit — CVExpress">
+  <meta property="og:description" content="Un CV clair, compatible ATS et prêt à envoyer en 5 minutes.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "CVExpress",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "fr",
+        "offers": {
+          "@type": "Offer",
+          "price": "5.00",
+          "priceCurrency": "EUR",
+          "description": "Pack Complet : export PDF sans filigrane, modèles premium et analyse ATS"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Le générateur de CV est-il vraiment gratuit ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui : vous pouvez remplir votre CV et voir l'aperçu en direct sans rien payer. Le pack Complet (5 € ou 3 000 FCFA) débloque l'export PDF sans filigrane, les modèles premium et le score ATS détaillé." }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je payer avec Wave ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui. Le paiement Wave est disponible pour le Sénégal et les pays d'Afrique de l'Ouest ; la carte bancaire, Apple Pay et PayPal sont acceptés pour l'international." }
+          },
+          {
+            "@type": "Question",
+            "name": "Mon CV est-il compatible avec les logiciels de recrutement (ATS) ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Le modèle produit une structure lisible sans colonnes ni tableaux complexes, et l'analyseur ATS signale les informations manquantes et les mots-clés à renforcer." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">CV</span> CVExpress</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#editeur">Créer mon CV</a>
+        <a href="#modeles">Modèles</a>
+        <a href="guides/index.html">Guides</a>
+        <a href="#faq">FAQ</a>
+        <a href="en/index.html" hreflang="en" lang="en">EN</a>
+        <a class="btn btn-primary btn-sm" href="#editeur">Commencer gratuitement</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-copy">
+        <span class="eyebrow">✦ Outil gratuit · compatible ATS · FR &amp; EN</span>
+        <h1>Un CV qui passe les filtres ATS, <span>prêt en 5 minutes</span></h1>
+        <p>Remplissez votre parcours, voyez le résultat en direct et exportez un PDF propre. Aucune inscription obligatoire pour commencer.</p>
+        <div class="trust-row">
+          <span>✓ Aperçu en temps réel</span>
+          <span>✓ 3 modèles professionnels</span>
+          <span>✓ Paiement Wave &amp; carte</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" id="paid-notice" style="display:none;margin-top:8px">
+      <div class="notice ok" style="display:block;margin:0">
+        <strong>Achat confirmé — export PDF activé.</strong> Utilisez le bouton « Exporter en PDF » à droite de l'aperçu pour enregistrer votre CV.
+      </div>
+    </div>
+
+    <div class="container" id="demo-notice" style="display:none;margin-top:8px">
+      <div class="demo-banner" style="margin:0">
+        <strong>Mode démo — export activé</strong>
+        Ce bouton « Imprimer » simule le téléchargement du PDF. En production, l'export sans filigrane sera débloqué uniquement après confirmation du paiement (Lemon Squeezy ou Wave Business API).
+      </div>
+    </div>
+
+    <section id="editeur" class="container workspace" aria-label="Éditeur de CV">
+      <!-- ================= FORMULAIRE ================= -->
+      <div class="panel form-panel no-print">
+        <div class="panel-head">
+          <h2>Vos informations</h2>
+          <span class="step-badge">Sauvegarde auto</span>
+        </div>
+
+        <form id="cv-form" autocomplete="on">
+          <fieldset>
+            <legend>1. Coordonnées</legend>
+            <div class="grid-2">
+              <div class="field"><label for="prenom">Prénom</label><input id="prenom" name="prenom" placeholder="Aminata" autocomplete="given-name"></div>
+              <div class="field"><label for="nom">Nom</label><input id="nom" name="nom" placeholder="Diop" autocomplete="family-name"></div>
+            </div>
+            <div class="field"><label for="titre">Titre professionnel</label><input id="titre" name="titre" placeholder="Développeuse web junior · Assistante commerciale"></div>
+            <div class="grid-2">
+              <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="aminata@exemple.com" autocomplete="email"></div>
+              <div class="field"><label for="telephone">Téléphone</label><input id="telephone" name="telephone" placeholder="+221 77 000 00 00" autocomplete="tel"></div>
+            </div>
+            <div class="grid-2">
+              <div class="field"><label for="ville">Ville / Pays</label><input id="ville" name="ville" placeholder="Dakar, Sénégal"></div>
+              <div class="field"><label for="linkedin">LinkedIn (optionnel)</label><input id="linkedin" name="linkedin" placeholder="linkedin.com/in/..."></div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Profil</legend>
+            <div class="field">
+              <label for="profil">Résumé en 2–3 phrases</label>
+              <textarea id="profil" name="profil" placeholder="Ex. : Jeune diplômée en informatique, spécialisée en développement web. J'ai conçu 3 applications PHP/React pour des PME et je cherche à rejoindre une équipe produit."></textarea>
+              <span class="hint">Mentionnez votre métier, vos résultats et votre objectif.</span>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Expériences</legend>
+            <div id="experiences"></div>
+            <button type="button" class="add-btn" id="add-experience">+ Ajouter une expérience</button>
+          </fieldset>
+
+          <fieldset>
+            <legend>4. Formations</legend>
+            <div id="formations"></div>
+            <button type="button" class="add-btn" id="add-formation">+ Ajouter une formation</button>
+          </fieldset>
+
+          <fieldset>
+            <legend>5. Compétences &amp; langues</legend>
+            <div class="field">
+              <label for="competences">Compétences (séparées par des virgules)</label>
+              <textarea id="competences" name="competences" placeholder="HTML/CSS, JavaScript, React, SQL, Gestion de projet, Anglais professionnel"></textarea>
+            </div>
+            <div class="field"><label for="langues">Langues</label><input id="langues" name="langues" placeholder="Français : natif · Anglais : B2 · Wolof : courant"></div>
+          </fieldset>
+        </form>
+
+        <!-- Score ATS -->
+        <div class="ats-card" aria-live="polite">
+          <div class="ats-top">
+            <span class="ats-label">Score ATS estimé</span>
+            <span class="ats-score" id="ats-score">0 %</span>
+          </div>
+          <div class="ats-bar"><div class="ats-bar-fill" id="ats-bar"></div></div>
+          <ul class="ats-list" id="ats-list"></ul>
+        </div>
+
+        <!-- CTA paiement -->
+        <div class="cta-box">
+          <div class="price-line">
+            <div class="price">5 € <small>ou 3 000 FCFA · paiement unique</small></div>
+            <span class="tag wave">Wave accepté</span>
+          </div>
+          <a class="btn btn-wave btn-lg" id="checkout-link" href="checkout.html">Télécharger mon CV en PDF →</a>
+          <p class="cta-note">PDF sans filigrane · modèles premium · conseils ATS · accès immédiat</p>
+        </div>
+      </div>
+
+      <!-- ================= APERÇU ================= -->
+      <div class="preview-column">
+        <div class="panel">
+          <div class="preview-toolbar no-print">
+            <h2>Aperçu en direct</h2>
+            <div class="theme-switch" role="group" aria-label="Choisir un modèle">
+              <button type="button" class="theme-btn active" data-theme="classique">Classique</button>
+              <button type="button" class="theme-btn" data-theme="moderne">Moderne</button>
+              <button type="button" class="theme-btn" data-theme="compact">Compact</button>
+              <button type="button" class="btn btn-outline btn-sm" id="print-btn" style="display:none" title="Enregistrer le CV en PDF">Exporter en PDF</button>
+            </div>
+          </div>
+          <div class="preview-stage">
+            <article class="cv-sheet" id="cv-preview" data-theme="classique" aria-label="Aperçu du CV"></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTIONS SEO ================= -->
+    <section id="modeles" class="seo-section">
+      <div class="container">
+        <h2>Des modèles adaptés à chaque métier</h2>
+        <p class="seo-lead">Un recruteur passe en moyenne 6 secondes sur un CV. Nos modèles mettent l'essentiel en avant et restent lisibles par les logiciels ATS.</p>
+        <div class="cards-3">
+          <a class="card" style="text-decoration:none;color:inherit" href="modeles/cv/sans-experience/index.html"><h3>Sans expérience</h3><p>Valorisez vos stages, projets d'école, bénévolat et compétences transférables.</p></a>
+          <a class="card" style="text-decoration:none;color:inherit" href="modeles/cv/infirmier/index.html"><h3>Infirmier &amp; santé</h3><p>Diplôme d'État, services, gestes techniques et prise en charge des patients.</p></a>
+          <a class="card" style="text-decoration:none;color:inherit" href="modeles/cv/commercial/index.html"><h3>Commercial &amp; vente</h3><p>Objectifs atteints, chiffre d'affaires, portefeuille et prospection.</p></a>
+        </div>
+        <p style="margin-top:18px"><a class="btn btn-outline btn-sm" href="modeles/cv/index.html">Voir tous les modèles par métier →</a></p>
+      </div>
+    </section>
+
+    <section id="guides" class="seo-section">
+      <div class="container">
+        <h2>Guides pour réussir votre candidature</h2>
+        <p class="seo-lead">Des méthodes courtes et applicables : passer les filtres ATS, choisir les bons mots-clés et écrire une lettre qui n'est pas un copier-coller.</p>
+        <div class="cards-3">
+          <a class="card" style="text-decoration:none;color:inherit" href="guides/comment-rediger-un-cv-ats/index.html"><h3>CV compatible ATS</h3><p>La structure une colonne et les formats que les logiciels lisent sans erreur.</p></a>
+          <a class="card" style="text-decoration:none;color:inherit" href="guides/lettre-de-motivation/index.html"><h3>Lettre de motivation</h3><p>Une méthode en 3 paragraphes avec un exemple complet.</p></a>
+          <a class="card" style="text-decoration:none;color:inherit" href="guides/erreurs-cv-a-eviter/index.html"><h3>12 erreurs à éviter</h3><p>La check-list à passer avant chaque envoi de candidature.</p></a>
+        </div>
+        <p style="margin-top:18px"><a class="btn btn-outline btn-sm" href="guides/index.html">Voir tous les guides →</a></p>
+      </div>
+    </section>
+
+    <section id="faq" class="seo-section">
+      <div class="container">
+        <h2>Questions fréquentes</h2>
+        <div class="faq-item"><h3>Le générateur est-il gratuit ?</h3><p>L'édition et l'aperçu sont gratuits. Le pack Complet à 5 € ou 3 000 FCFA débloque l'export PDF sans filigrane, les modèles premium et le score ATS détaillé.</p></div>
+        <div class="faq-item"><h3>Puis-je payer avec Wave ?</h3><p>Oui : cliquez sur « Payer avec Wave » sur la page de paiement, scannez le QR code dans l'app Wave et saisissez le montant indiqué. La carte bancaire est disponible pour l'international.</p></div>
+        <div class="faq-item"><h3>Mes données sont-elles conservées ?</h3><p>Dans ce prototype, votre CV reste dans votre navigateur (stockage local) et n'est envoyé nulle part. La version finale prévoit un hébergement sécurisé et une suppression à la demande.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 CVExpress — Prototype</span>
+      <span>Confidentialité · CGU · Mentions légales · Contact</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
